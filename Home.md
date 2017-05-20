@@ -1,1 +1,5 @@
-Welcome to the gui-1h2017-08 wiki!
+Установочные версии для игры:
+
+[Windows](https://www.dropbox.com/s/bjvupqik5bxsmjg/GameLabyrinthInstaller.exe?dl=0)
+
+[Linux](https://www.dropbox.com/s/rz7lsx0n0v6tagq/Labyrinth.rar?dl=0)
